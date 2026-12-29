@@ -53,9 +53,19 @@ Building on the [**Seurat PBMC3K tutorial**](https://satijalab.org/seurat/articl
 
 The findings support the proposed annotations. However, overlapping gene signatures and sensitivity to clustering parameters limit definitive conclusions about differentiation states.
 
+---
+
+## Selected Visualizations
+
+### T-cell Marker Expression
+
 <img width="4500" height="1800" alt="Tcell_specialized_markers" src="https://github.com/user-attachments/assets/9d0e4253-c93b-4d4c-bcaa-83dc453bcdae" />
 
+### Differential Gene Expression
+
 <img width="3000" height="2100" alt="DE_VolcanoPlot" src="https://github.com/user-attachments/assets/1436ac72-4b2d-4672-aa6a-c95c710b49b3" />
+
+### Cross-dataset Consistency
 
 <img width="3000" height="1800" alt="Cross_dataset_marker_comparison" src="https://github.com/user-attachments/assets/28231ba7-6fab-4edc-a43f-87ed0921e7bd" />
 
