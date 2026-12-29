@@ -69,5 +69,4 @@ The findings support the proposed annotations. However, overlapping gene signatu
 ## References
 
 - [Seurat – PBMC3K Guided Clustering Tutorial](https://satijalab.org/seurat/articles/pbmc3k_tutorial.html)
-- [Zheng et al. (2017) – Massively parallel digital transcriptional profiling of single cells](https://doi.org/10.1038/ncomms14049)
 - [DuoClustering2018 – Bioconductor](https://bioconductor.org/packages/DuoClustering2018/)
