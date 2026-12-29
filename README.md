@@ -82,7 +82,7 @@ git clone https://github.com/AsalRb/T-cell-heterogeneity-scRNA-seq.git
 ```
 
 2. Install the required R packages listed above.
-3. Download the [PBMC3K dataset](https://satijalab.org/seurat/articles/pbmc3k_tutorial.html) and extract it into the project directory.
+3. Download the [PBMC3K dataset](https://cf.10xgenomics.com/samples/cell/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz) and extract it into the project root directory.
 4. Set the working directory to the project root and run the scripts in order:
 
 ```r
