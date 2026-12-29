@@ -73,6 +73,27 @@ The findings support the proposed annotations. However, overlapping gene signatu
 
 ---
 
+## Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/AsalRb/T-cell-heterogeneity-scRNA-seq.git
+```
+
+2. Install the required R packages listed above.
+3. Download the [PBMC3K dataset](https://satijalab.org/seurat/articles/pbmc3k_tutorial.html) and extract it into the project directory.
+4. Set the working directory to the project root and run the scripts in order:
+
+```r
+source("scripts/01_PBMC3K_Preprocessing_and_Annotation.R")
+source("scripts/02_PBMC3K_Tcell_Heterogeneity.R")
+```
+
+The external validation dataset (Zhengmix8eq) is retrieved automatically through the **DuoClustering2018** package.
+
+---
+
 ## References
 
 - [Seurat – PBMC3K Guided Clustering Tutorial](https://satijalab.org/seurat/articles/pbmc3k_tutorial.html)
